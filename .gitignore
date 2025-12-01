@@ -1,0 +1,85 @@
+# ===============================
+# Global OS & Editor Junk
+# ===============================
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+
+# VSCode
+.vscode/
+.history/
+
+# Environment Files
+.env
+.env.*
+*.env.local
+!.env.example
+
+# ===============================
+# Node Backend (backend/)
+# ===============================
+
+backend/node_modules/
+backend/.env
+backend/.cache/
+backend/dist/
+backend/build/
+backend/logs/
+backend/uploads/
+backend/temp/
+backend/debug/
+
+# NPM & Logs
+backend/npm-debug.log*
+backend/yarn-debug.log*
+backend/yarn-error.log*
+backend/pnpm-debug.log*
+
+# PM2 logs
+backend/.pm2/
+
+# ===============================
+# React + Vite Frontend (frontend/)
+# ===============================
+
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.*
+frontend/.vite/
+frontend/.cache/
+
+# Log Files
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# ===============================
+# General Node & Tooling
+# ===============================
+
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+
+# Temporary build artifacts
+dist/
+build/
+cache/
+coverage/
+
+# ===============================
+# Misc
+# ===============================
+*.local
+*.secret
+*.bak
+*.backup
+*.orig
+*.generated
